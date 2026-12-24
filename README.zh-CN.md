@@ -146,7 +146,7 @@ php bin/report.php
 
 ## 文档
 
-开发者文档列出了每个契约由哪个包实现，并说明了如何使用每一组契约，附有指向实现包的链接：[SuperKernel Contract](https://github.com/super-kernel/.github/blob/main/docs/components/contract.zh-CN.md)。
+开发者文档列出了每个契约由哪个包实现，并说明了如何使用每一组契约，附有指向实现包的链接：[SuperKernel Contract](https://github.com/super-kernel/.github/blob/main/docs/zh-CN/components/contract.md)。
 
 ## 许可证
 
