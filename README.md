@@ -146,7 +146,7 @@ It prints `Invoice has 2 public methods`.
 
 ## Documentation
 
-The developer documentation lists which package implements each contract and describes how to use each group, with links to the implementing packages: [SuperKernel Contract](https://github.com/super-kernel/.github/blob/main/docs/components/contract.md).
+The developer documentation lists which package implements each contract and describes how to use each group, with links to the implementing packages: [SuperKernel Contract](https://github.com/super-kernel/.github/blob/main/docs/en/components/contract.md).
 
 ## License
 
