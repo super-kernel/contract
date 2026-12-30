@@ -50,7 +50,7 @@ interface AutoLoaderInterface
     /**
      * Removes only this loader after all mappings have loaded.
      *
-     * @throws RuntimeException When mappings refer to undeclared symbols or this loader cannot be removed from SPL
+     * @throws RuntimeException When a mapped symbol is not loaded yet or this loader cannot be removed from SPL
      */
     public function unregister(): void;
 }
